@@ -1,1 +1,1 @@
-this is going to be practicing of react js 
+# Revising and exploring the concepts of react.js
